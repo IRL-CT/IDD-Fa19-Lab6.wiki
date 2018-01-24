@@ -6,7 +6,10 @@ Welcome to the simple-ChatBot wiki!
 Clone(download) the repository from GitHub to the IxE. 
 
 1. Go to the home folder ```cd ~```
-1. Clone the git repository ```git clone https://github.com/FAR-Lab/simple-ChatBot simple-ChatBot```
+1. Clone the git repository 
+```shell
+git clone https://github.com/FAR-Lab/simple-ChatBot simple-ChatBot
+```
 1. We change directory into the downloaded folder with ```cd simple-ChatBot```
 1. Let npm install the required node packages with ```npm install```
 
