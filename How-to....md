@@ -1,10 +1,6 @@
 Welcome to the simple-ChatBot wiki!
-
----
 ## Installation
-
 Clone(download) the repository from GitHub to the IxE. 
-
 1. Go to the home folder ```cd ~```
 1. Clone the git repository 
 ```shell
@@ -12,18 +8,14 @@ git clone https://github.com/FAR-Lab/simple-ChatBot simple-ChatBot
 ```
 1. We change directory into the downloaded folder with ```cd simple-ChatBot```
 1. Let npm install the required node packages with ```npm install```
-
 At this point, you will have downloaded the main program and all required packages to run it. 
 
----
 ## Start-Up
 Now we need to start the server and connect to it with a browser.
 We start the server by typing ```node chatServer.js```
-
 In a browser go to ```ixe[00].local:8001``` (replace the [00] with the number associated with that interaction engine).
-
 Once loaded, you should see a text field and the first greeting from the ChatBot.
----
+
 ### Debugging
 If the previous steps did not work there are a few things you can easily check/debug:
 1. verify that the server is running. The command line window from your ixe[00] should say 
@@ -38,9 +30,8 @@ pi@ixe[00]:~/test/simple-ChatBot $ ls
 chatServer.js  license.txt  node_modules  package.json  package-lock.json  public  README.txt
 ```
 If files are missing or you are not in the correct folder change to the correct folder location and try to re-run the instructions from the tutorial.  
-
 1. Make sure that you are connected to the same network as the interaction engine. This type of server is typically only routed/addressable locally i.e. when you are on the same network.
----
+
 ## Understanding the code
 
 
