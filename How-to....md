@@ -14,6 +14,7 @@ git clone https://github.com/FAR-Lab/simple-ChatBot simple-ChatBot
 1. Let npm install the required node packages with ```npm install```
 
 At this point, you will have downloaded the main program and all required packages to run it. 
+
 ---
 ## Start-Up
 Now we need to start the server and connect to it with a browser.
