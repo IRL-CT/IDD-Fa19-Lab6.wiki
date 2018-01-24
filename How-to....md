@@ -1,7 +1,7 @@
 Welcome to the simple-ChatBot wiki!
 ## Installation
 Clone(download) the repository from GitHub to the IxE. 
-1. Go to the home folder with```cd ~```
+1. Go to the home folder with ```cd ~```
 1. Clone the git repository with
 ```
 git clone https://github.com/FAR-Lab/simple-ChatBot simple-ChatBot
@@ -33,6 +33,19 @@ If files are missing or you are not in the correct folder change to the correct 
 Second, make sure that you are connected to the same network as the interaction engine. This type of server is typically only routed/addressable locally i.e. when you are on the same network.
 
 ## Understanding the code
+
+
+What does the server do?
+
+What does the client do?
+
+How do they communicate?
+
+Where does the chatbot actually live?
+
+How can we change the chatbot?
+
+
 
 
 
